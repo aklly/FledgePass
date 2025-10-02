@@ -1,0 +1,3 @@
+aix/ppc/shell_bind_tcp
+cmd/unix/interact
+cmd/unix/reverse_netcat
